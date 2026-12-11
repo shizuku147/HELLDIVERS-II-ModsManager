@@ -21,7 +21,7 @@
 
 **A. 直接下载（推荐）**
 
-- [下载 LunaMyMaster.exe](https://github.com/shizuku147/HELLDIVERS-II-Mods-Manager-2-/releases/download/V1.0.0/LunaMyMaster.exe)（V1.0.0，约 415 KB）
+- [下载 LunaMyMaster.exe](https://github.com/shizuku147/HELLDIVERS-II-Mods-Manager-2-/releases/download/V1.0.1/LunaMyMaster.exe)（V1.0.1，约 407 KB）
 - 下载后放到任意文件夹，双击即用 —— 例如 `D:\Tools\LunaMyMaster\`
 - 电脑需要 **Windows 10/11** + **.NET 9 桌面运行时**（[下载](https://dotnet.microsoft.com/download/dotnet/9.0)）
 
